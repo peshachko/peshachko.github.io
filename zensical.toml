@@ -5,7 +5,7 @@ site_author = "Димитър Димитров (drdv.net)"
 site_url = "https://peshachko.bg/"
 repo_url = "https://github.com/peshachko/peshachko.github.io"
 edit_uri = "edit/main/docs/"
-copyright = """&copy; 2025 НПО Пешачко (contact@peshachko.bg)"""
+copyright = """&copy; 2025 НПО Пешачко (marinela.dimitrova@peshachko.bg)"""
 extra_css = ["stylesheets/extra.css", "stylesheets/glightbox.min.css"]
 
 nav = [
@@ -19,6 +19,7 @@ nav = [
 	
 	
 	{"Минали" = [
+		{"29 Ноември 2026 (София)" = "events/20261129-sofia.md"},
 		{"24 Октомври 2026 (София)" = "events/20261024-sofia.md"},
 		{"18 Октомври 2026 (София)" = "events/20261018-sofia.md"},
 		{"22 Септември 2026 (Варна)" = "events/20260922-varna.md"},

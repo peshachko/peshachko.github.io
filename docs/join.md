@@ -12,16 +12,14 @@
 
 !!! note "Членство"
 
-	Ако искаш да станеш официален член на Пешачко, трябва да ни изпратиш на `contact@peshachko.bg`
+	Ако искаш да станеш официален член на Пешачко, трябва да ни изпратиш на `marinela.dimitrova@peshachko.bg`
 	попълнено [това заявление](documents/заявление_членство.pdf), в което удостоверяваш, че си
 	прочел и си съгласен с нашия [устав](documents/устав.pdf), както и да попълниш имената и
 	електронна си поща[^email]. Годишният членски внос е €25 (можеш да го платиш с [банков превод](donate.md)).
 
-Можеш да ни пишеш на `contact@peshachko.bg` или да се включиш в групите ни във
+Можеш да ни пишеш на `marinela.dimitrova@peshachko.bg` или да се включиш в групите ни във
 [:fontawesome-brands-facebook: Фейсбук](https://www.facebook.com/share/1ap91aSfj3) и
-[:fontawesome-brands-instagram: Инстаграм](https://www.instagram.com/peshachko). Нашата
-документация, се намира в [:fontawesome-brands-github:
-GitHub](https://github.com/peshachko).
+[:fontawesome-brands-instagram: Инстаграм](https://www.instagram.com/peshachko).
 
 [^email]: Публично обявяваме само имената на нашите [членове](members.md), но не и
     тяхната електронната поща. Електронната поща се използва само за организиране на
