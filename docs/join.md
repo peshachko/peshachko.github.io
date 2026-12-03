@@ -19,9 +19,7 @@
 
 Можеш да ни пишеш на `contact@peshachko.bg` или да се включиш в групите ни във
 [:fontawesome-brands-facebook: Фейсбук](https://www.facebook.com/share/1ap91aSfj3) и
-[:fontawesome-brands-instagram: Инстаграм](https://www.instagram.com/peshachko). Нашата
-документация, се намира в [:fontawesome-brands-github:
-GitHub](https://github.com/peshachko).
+[:fontawesome-brands-instagram: Инстаграм](https://www.instagram.com/peshachko).
 
 [^email]: Публично обявяваме само имената на нашите [членове](members.md), но не и
     тяхната електронната поща. Електронната поща се използва само за организиране на
